@@ -1,0 +1,19 @@
+===========================
+Step- 1: Create user model.
+===========================
+1. username
+2. email
+3. password
+4. profileImage
+5. bio
+6. profession
+7. role
+===========================
+
+===============================
+Step-2: Create routes for user.
+===============================
+gat: get info from database
+post: post info from client to database
+put/patch: update or edit info
+delete: delete info from database
