@@ -24,7 +24,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://lebaba-backend-rho.vercel.app",
+      "https://lebaba-frontend-alpha.vercel.app",
     ],
     credentials: true,
   }),
