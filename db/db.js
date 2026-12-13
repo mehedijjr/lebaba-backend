@@ -1,14 +1,19 @@
 import mongoose from "mongoose";
 
 export const connectDb = async (url) => {
-  if (!url) {
-    throw new Error("🗝 Mongo db url has been missing!");
+  if (mongoose.connection.readyState === 1) {
+    return;
   }
+
+  if (!url) {
+    throw new Error("MongoDB URL is missing!");
+  }
+
   try {
     await mongoose.connect(url);
-    console.log("✅ Database connection successful");
+    console.log("Database connected successfully");
   } catch (error) {
-    console.log("❌ Database connection failed!");
+    console.error("Database connection failed:", error);
     throw error;
   }
 };
